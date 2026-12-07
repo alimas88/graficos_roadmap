@@ -63,6 +63,7 @@ Datas novas entram no CSV, com a fonte na coluna `fonte_data`.
 - Tema `tema_nt()`; eixo de tempo `escala_x_tempo()` (2000–2024, passo de 4 anos); legenda no rodapé. Séries mais curtas que a janela (CMO desde 2005, ENS desde 2007, desligamentos desde 2014) levam aviso na legenda.
 - Cor principal `#08519C`; paletas `pal_usinas` e `paleta_tensao` em `R/tema.R`. Subsistemas na ordem SUDESTE, NORDESTE, SUL, NORTE, com rótulos de `rotulo_subsistema`.
 - Métodos fixados: ENA mensal = ENA média / MLT média do mês; EAR = último dia do mês; EAR do SIN = soma verificada / soma máxima; geração = soma das usinas por hora dividida pelas horas do mês, sem BOMBEAMENTO, em GWmed.
+- Cada tópico (`##`) abre com um parágrafo-resumo em negrito, em `::: resumo` (estilo em `estilo.css`), detalhado nos parágrafos seguintes, como na minuta da NT. Seções sem numeração; o sumário lateral lista só os títulos dos tópicos. Sem número de seção, `@sec-...` vira "Seção N" sem sentido: use link com o título, `[título](#sec-...)`.
 - Figuras ainda não implementadas ficam em `::: fig-placeholder` com **Conteúdo**, **Dados** e **Interatividade**, dentro do bloco `#fig-...` com a legenda final.
 - Subsistemas em abas (`::: {.panel-tabset}`) dentro do bloco `#fig-...`, com a legenda da figura após as abas. Painéis alinhados no tempo em `facet_wrap(ncol = 1)` substituem eixo duplo.
 

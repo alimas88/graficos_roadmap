@@ -30,3 +30,9 @@ h1, h2, h3 { color: var(--nt-azul); }
 .fig-placeholder p:last-child { margin-bottom: 0; }
 
 table { font-size: 0.92rem; }
+
+/* Parágrafo-resumo que abre cada tópico (estética da minuta da NT) */
+.resumo p {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
