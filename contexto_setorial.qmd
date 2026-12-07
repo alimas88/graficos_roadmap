@@ -4,8 +4,7 @@ subtitle: "Nota Técnica — Roadmap de Resiliência do SEB · versão prelimina
 date: today
 date-format: "DD/MM/YYYY"
 lang: pt-BR
-number-sections: true
-number-offset: 4
+number-sections: false
 bibliography: referencias.bib
 link-citations: true
 crossref:
@@ -63,8 +62,6 @@ geracao_sin <- preparar_geracao_sin(geracao_mensal)
 Esta versão reorganiza o texto da NT e reserva o lugar de cada figura. As figuras de ENA e EAR e de geração x CMO já são geradas a partir dos dados do ONS; as demais ainda são quadros que descrevem o conteúdo, a fonte de dados e a interatividade proposta. Trechos [destacados assim]{.verificar} dependem de conferência com a fonte ou com a série de dados correspondente.
 :::
 
-# Contexto setorial e climático {#sec-contexto}
-
 A matriz elétrica brasileira é majoritariamente renovável e fortemente dependente de recursos naturais. Em 2024, a participação de fontes renováveis na matriz elétrica (incluindo o SIN, os Sistemas Isolados e a autoprodução não injetada na rede) foi de 88,2%, muito superior à média mundial (29,9% em 2022), e se mantém acima de 70% desde 2004 [@epe2025ben]. A geração é liderada pela fonte hidráulica (55,3% em 2024), seguida pelas fontes eólica, solar e biomassa.
 
 Essa dependência torna o sistema especialmente sensível a eventos climáticos, que moldaram, ao longo do tempo, sua trajetória de resiliência e aprimoramento operacional. Compreender a resiliência do Sistema Interligado Nacional (SIN) exige, portanto, analisar como o sistema reagiu aos principais eventos climáticos sob a ótica da oferta, do armazenamento, da rede de transmissão e da demanda. Essa leitura fornece a base para identificar vulnerabilidades, impactos sofridos e medidas de adaptação adotadas, bem como os avanços institucionais, operacionais e estruturais que conformaram o sistema atual (@fig-capacidade).
@@ -79,6 +76,10 @@ Evolução da capacidade instalada do SIN por tipo de usina, 2000–2024. Fontes
 :::
 
 ## 2001: crise de oferta em um sistema pouco integrado {#sec-2001}
+
+::: resumo
+A crise de 2001 resultou menos da hidrologia desfavorável do que de vulnerabilidades estruturais: matriz pouco diversificada, investimento insuficiente em geração e transmissão e uma rede incapaz de transferir a energia disponível no Sul. A resposta combinou coordenação centralizada, autorracionamento com metas de economia e contratação de térmicas emergenciais.
+:::
 
 A crise energética de 2001 evidenciou vulnerabilidades estruturais do Sistema Elétrico Brasileiro, resultantes da elevada dependência hidrológica combinada à fragilidade do planejamento e da expansão da oferta. À época, o sistema era essencialmente hidrotérmico, com predominância da geração hidráulica, reduzida capacidade térmica e matriz pouco diversificada (@fig-capacidade). A escassez de chuvas atuou como fator desencadeador da crise, mas não constituiu sua causa principal. O racionamento ocorreu com tamanha severidade devido a vulnerabilidades preexistentes, associadas sobretudo à insuficiência de investimentos em geração e transmissão, ao atraso de obras estruturantes e ao descompasso entre o crescimento do consumo e o da capacidade instalada durante a transição institucional do setor [@tolmasquim2000; @kelman2001; @epe2023a].
 
@@ -181,7 +182,7 @@ Geração hidrelétrica e termelétrica mensal do SIN (média mensal, sem bombea
 
 Decisões governamentais expuseram involuntariamente as distribuidoras ao mercado de curto prazo em um contexto de preços elevados, resultando em forte endividamento, posteriormente mitigado pela criação da Conta no Ambiente de Contratação Regulada (Conta ACR). Nesse contexto entrou em vigor, em janeiro de 2015, o sistema de bandeiras tarifárias, instituído em 2013 e aplicado em caráter de teste em 2014, para sinalizar ao consumidor o custo da geração e permitir a recuperação mais imediata dos custos do despacho termelétrico [@eplus2024].
 
-Com a melhora das afluências, as térmicas de CVU mais elevado foram desligadas a partir de março de 2016, data que marca o fim da crise de suprimento, iniciada em outubro de 2012. Ao longo desses 42 meses, o custo total foi estimado em cerca de US\$ 33 bilhões, dos quais US\$ 30,8 bilhões associados à geração termelétrica [@eplus2024]. Os níveis dos reservatórios, porém, só se recuperaram plenamente em 2022 (@sec-2021).
+Com a melhora das afluências, as térmicas de CVU mais elevado foram desligadas a partir de março de 2016, data que marca o fim da crise de suprimento, iniciada em outubro de 2012. Ao longo desses 42 meses, o custo total foi estimado em cerca de US\$ 33 bilhões, dos quais US\$ 30,8 bilhões associados à geração termelétrica [@eplus2024]. Os níveis dos reservatórios, porém, só se recuperaram plenamente em 2022 (ver [2021: a primeira crise híbrida](#sec-2021)).
 
 ## 2016–2024: renováveis variáveis e estoque de energia estagnado {#sec-transicao}
 
